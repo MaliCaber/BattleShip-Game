@@ -68,14 +68,6 @@ BattleShip/
 - After a miss, turn passes to opponent
 - Winner is the first to sink all 9 enemy ships (total of 20 hits)
 
-## Author
-
-Project developed as a high school graduation project.
-
-## License
-
-Educational project.
-
 ---
 
 # BattleShip - Potapanje Brodova
@@ -147,11 +139,3 @@ BattleShip/
 - Nakon pogotka nastavljaš da pucaš
 - Nakon promašaja, red prelazi na protivnika
 - Pobednik je onaj ko prvi potopi svih 9 brodova protivnika (ukupno 20 pogodaka)
-
-## Autor
-
-Projekat razvijen kao maturski rad.
-
-## Licenca
-
-Edukacioni projekat.
