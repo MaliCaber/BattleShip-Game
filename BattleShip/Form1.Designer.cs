@@ -28,15 +28,17 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lbPrikaz = new System.Windows.Forms.Label();
             this.label41 = new System.Windows.Forms.Label();
             this.lbBrojPogodakaIgraca = new System.Windows.Forms.Label();
             this.label42 = new System.Windows.Forms.Label();
             this.lbBrojPogodakaRacunara = new System.Windows.Forms.Label();
             this.label43 = new System.Windows.Forms.Label();
-            this.label44 = new System.Windows.Forms.Label();
             this.gbComputerStats = new System.Windows.Forms.GroupBox();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.btnNewGame = new System.Windows.Forms.Button();
+            this.cbSelect = new System.Windows.Forms.ComboBox();
+            this.rbVert = new System.Windows.Forms.RadioButton();
+            this.rbHoriz = new System.Windows.Forms.RadioButton();
             this.label40 = new System.Windows.Forms.Label();
             this.label39 = new System.Windows.Forms.Label();
             this.label21 = new System.Windows.Forms.Label();
@@ -77,24 +79,21 @@
             this.label18 = new System.Windows.Forms.Label();
             this.label19 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
+            this.label45 = new System.Windows.Forms.Label();
+            this.label46 = new System.Windows.Forms.Label();
+            this.label47 = new System.Windows.Forms.Label();
+            this.label44 = new System.Windows.Forms.Label();
+            this.label48 = new System.Windows.Forms.Label();
+            this.label49 = new System.Windows.Forms.Label();
+            this.label50 = new System.Windows.Forms.Label();
             this.gbComputerStats.SuspendLayout();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
             // 
-            // lbPrikaz
-            // 
-            this.lbPrikaz.AutoSize = true;
-            this.lbPrikaz.Location = new System.Drawing.Point(209, 16);
-            this.lbPrikaz.Name = "lbPrikaz";
-            this.lbPrikaz.Size = new System.Drawing.Size(41, 13);
-            this.lbPrikaz.TabIndex = 2;
-            this.lbPrikaz.Text = "label17";
-            // 
             // label41
             // 
             this.label41.AutoSize = true;
-            this.label41.Location = new System.Drawing.Point(6, 31);
+            this.label41.Location = new System.Drawing.Point(6, 16);
             this.label41.Name = "label41";
             this.label41.Size = new System.Drawing.Size(111, 13);
             this.label41.TabIndex = 3;
@@ -103,7 +102,7 @@
             // lbBrojPogodakaIgraca
             // 
             this.lbBrojPogodakaIgraca.AutoSize = true;
-            this.lbBrojPogodakaIgraca.Location = new System.Drawing.Point(136, 31);
+            this.lbBrojPogodakaIgraca.Location = new System.Drawing.Point(123, 16);
             this.lbBrojPogodakaIgraca.Name = "lbBrojPogodakaIgraca";
             this.lbBrojPogodakaIgraca.Size = new System.Drawing.Size(13, 13);
             this.lbBrojPogodakaIgraca.TabIndex = 4;
@@ -112,7 +111,7 @@
             // label42
             // 
             this.label42.AutoSize = true;
-            this.label42.Location = new System.Drawing.Point(6, 31);
+            this.label42.Location = new System.Drawing.Point(7, 16);
             this.label42.Name = "label42";
             this.label42.Size = new System.Drawing.Size(124, 13);
             this.label42.TabIndex = 5;
@@ -121,7 +120,7 @@
             // lbBrojPogodakaRacunara
             // 
             this.lbBrojPogodakaRacunara.AutoSize = true;
-            this.lbBrojPogodakaRacunara.Location = new System.Drawing.Point(133, 31);
+            this.lbBrojPogodakaRacunara.Location = new System.Drawing.Point(137, 16);
             this.lbBrojPogodakaRacunara.Name = "lbBrojPogodakaRacunara";
             this.lbBrojPogodakaRacunara.Size = new System.Drawing.Size(13, 13);
             this.lbBrojPogodakaRacunara.TabIndex = 6;
@@ -130,27 +129,21 @@
             // label43
             // 
             this.label43.AutoSize = true;
-            this.label43.Location = new System.Drawing.Point(6, 44);
+            this.label43.Location = new System.Drawing.Point(7, 44);
             this.label43.Name = "label43";
-            this.label43.Size = new System.Drawing.Size(41, 13);
+            this.label43.Size = new System.Drawing.Size(40, 13);
             this.label43.TabIndex = 7;
-            this.label43.Text = "label43";
-            // 
-            // label44
-            // 
-            this.label44.AutoSize = true;
-            this.label44.Location = new System.Drawing.Point(9, 44);
-            this.label44.Name = "label44";
-            this.label44.Size = new System.Drawing.Size(41, 13);
-            this.label44.TabIndex = 8;
-            this.label44.Text = "label44";
+            this.label43.Text = "Carrier:";
             // 
             // gbComputerStats
             // 
-            this.gbComputerStats.Controls.Add(this.button1);
             this.gbComputerStats.Controls.Add(this.label44);
+            this.gbComputerStats.Controls.Add(this.label48);
             this.gbComputerStats.Controls.Add(this.label42);
+            this.gbComputerStats.Controls.Add(this.label49);
+            this.gbComputerStats.Controls.Add(this.btnNewGame);
             this.gbComputerStats.Controls.Add(this.lbBrojPogodakaRacunara);
+            this.gbComputerStats.Controls.Add(this.label50);
             this.gbComputerStats.Location = new System.Drawing.Point(465, 12);
             this.gbComputerStats.Name = "gbComputerStats";
             this.gbComputerStats.Size = new System.Drawing.Size(437, 132);
@@ -160,16 +153,68 @@
             // 
             // groupBox1
             // 
+            this.groupBox1.Controls.Add(this.label47);
+            this.groupBox1.Controls.Add(this.label46);
+            this.groupBox1.Controls.Add(this.cbSelect);
+            this.groupBox1.Controls.Add(this.label45);
+            this.groupBox1.Controls.Add(this.rbVert);
+            this.groupBox1.Controls.Add(this.rbHoriz);
             this.groupBox1.Controls.Add(this.label41);
             this.groupBox1.Controls.Add(this.label43);
             this.groupBox1.Controls.Add(this.lbBrojPogodakaIgraca);
-            this.groupBox1.Controls.Add(this.lbPrikaz);
             this.groupBox1.Location = new System.Drawing.Point(12, 12);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(437, 132);
             this.groupBox1.TabIndex = 10;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Client";
+            // 
+            // btnNewGame
+            // 
+            this.btnNewGame.Location = new System.Drawing.Point(347, 59);
+            this.btnNewGame.Name = "btnNewGame";
+            this.btnNewGame.Size = new System.Drawing.Size(75, 23);
+            this.btnNewGame.TabIndex = 12;
+            this.btnNewGame.Text = "New Game";
+            this.btnNewGame.UseVisualStyleBackColor = true;
+            this.btnNewGame.Click += new System.EventHandler(this.BtnNewGame_Click);
+            // 
+            // cbSelect
+            // 
+            this.cbSelect.FormattingEnabled = true;
+            this.cbSelect.Items.AddRange(new object[] {
+            "Carrier",
+            "Battleship",
+            "Destroyer",
+            "Patroler"});
+            this.cbSelect.Location = new System.Drawing.Point(167, 13);
+            this.cbSelect.Name = "cbSelect";
+            this.cbSelect.Size = new System.Drawing.Size(121, 21);
+            this.cbSelect.TabIndex = 11;
+            this.cbSelect.SelectedIndexChanged += new System.EventHandler(this.ComboBox1_SelectedIndexChanged);
+            // 
+            // rbVert
+            // 
+            this.rbVert.AutoSize = true;
+            this.rbVert.Location = new System.Drawing.Point(167, 64);
+            this.rbVert.Name = "rbVert";
+            this.rbVert.Size = new System.Drawing.Size(72, 17);
+            this.rbVert.TabIndex = 10;
+            this.rbVert.TabStop = true;
+            this.rbVert.Text = "Vertikalno";
+            this.rbVert.UseVisualStyleBackColor = true;
+            // 
+            // rbHoriz
+            // 
+            this.rbHoriz.AutoSize = true;
+            this.rbHoriz.Checked = true;
+            this.rbHoriz.Location = new System.Drawing.Point(167, 41);
+            this.rbHoriz.Name = "rbHoriz";
+            this.rbHoriz.Size = new System.Drawing.Size(84, 17);
+            this.rbHoriz.TabIndex = 9;
+            this.rbHoriz.TabStop = true;
+            this.rbHoriz.Text = "Horizontalno";
+            this.rbHoriz.UseVisualStyleBackColor = true;
             // 
             // label40
             // 
@@ -531,15 +576,68 @@
             this.label20.TabIndex = 75;
             this.label20.Text = "8";
             // 
-            // button1
+            // label45
             // 
-            this.button1.Location = new System.Drawing.Point(38, 74);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(75, 23);
-            this.button1.TabIndex = 9;
-            this.button1.Text = "button1";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
+            this.label45.AutoSize = true;
+            this.label45.Location = new System.Drawing.Point(6, 64);
+            this.label45.Name = "label45";
+            this.label45.Size = new System.Drawing.Size(56, 13);
+            this.label45.TabIndex = 13;
+            this.label45.Text = "Battleship:";
+            // 
+            // label46
+            // 
+            this.label46.AutoSize = true;
+            this.label46.Location = new System.Drawing.Point(6, 84);
+            this.label46.Name = "label46";
+            this.label46.Size = new System.Drawing.Size(55, 13);
+            this.label46.TabIndex = 14;
+            this.label46.Text = "Destroyer:";
+            // 
+            // label47
+            // 
+            this.label47.AutoSize = true;
+            this.label47.Location = new System.Drawing.Point(6, 104);
+            this.label47.Name = "label47";
+            this.label47.Size = new System.Drawing.Size(46, 13);
+            this.label47.TabIndex = 15;
+            this.label47.Text = "Patroler:";
+            // 
+            // label44
+            // 
+            this.label44.AutoSize = true;
+            this.label44.Location = new System.Drawing.Point(6, 104);
+            this.label44.Name = "label44";
+            this.label44.Size = new System.Drawing.Size(46, 13);
+            this.label44.TabIndex = 19;
+            this.label44.Text = "Patroler:";
+            // 
+            // label48
+            // 
+            this.label48.AutoSize = true;
+            this.label48.Location = new System.Drawing.Point(6, 84);
+            this.label48.Name = "label48";
+            this.label48.Size = new System.Drawing.Size(55, 13);
+            this.label48.TabIndex = 18;
+            this.label48.Text = "Destroyer:";
+            // 
+            // label49
+            // 
+            this.label49.AutoSize = true;
+            this.label49.Location = new System.Drawing.Point(6, 64);
+            this.label49.Name = "label49";
+            this.label49.Size = new System.Drawing.Size(56, 13);
+            this.label49.TabIndex = 17;
+            this.label49.Text = "Battleship:";
+            // 
+            // label50
+            // 
+            this.label50.AutoSize = true;
+            this.label50.Location = new System.Drawing.Point(7, 44);
+            this.label50.Name = "label50";
+            this.label50.Size = new System.Drawing.Size(40, 13);
+            this.label50.TabIndex = 16;
+            this.label50.Text = "Carrier:";
             // 
             // Form1
             // 
@@ -588,6 +686,7 @@
             this.Controls.Add(this.label31);
             this.Controls.Add(this.label33);
             this.Controls.Add(this.label32);
+            this.MaximizeBox = false;
             this.Name = "Form1";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
@@ -601,13 +700,11 @@
         }
 
         #endregion
-        private System.Windows.Forms.Label lbPrikaz;
         private System.Windows.Forms.Label label41;
         private System.Windows.Forms.Label lbBrojPogodakaIgraca;
         private System.Windows.Forms.Label label42;
         private System.Windows.Forms.Label lbBrojPogodakaRacunara;
         private System.Windows.Forms.Label label43;
-        private System.Windows.Forms.Label label44;
         private System.Windows.Forms.GroupBox gbComputerStats;
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.Label label40;
@@ -650,7 +747,17 @@
         private System.Windows.Forms.Label label18;
         private System.Windows.Forms.Label label19;
         private System.Windows.Forms.Label label20;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.RadioButton rbVert;
+        private System.Windows.Forms.RadioButton rbHoriz;
+        private System.Windows.Forms.ComboBox cbSelect;
+        private System.Windows.Forms.Button btnNewGame;
+        private System.Windows.Forms.Label label44;
+        private System.Windows.Forms.Label label48;
+        private System.Windows.Forms.Label label49;
+        private System.Windows.Forms.Label label50;
+        private System.Windows.Forms.Label label47;
+        private System.Windows.Forms.Label label46;
+        private System.Windows.Forms.Label label45;
     }
 }
 
